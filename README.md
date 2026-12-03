@@ -30,5 +30,7 @@
 
 ## Connect With Me
 
-- **LinkedIn:** YOUR_LINKEDIN_PROFILE_URL
-- **Email:** YOUR_COLLEGE_EMAIL
+- **LinkedIn:** www.linkedin.com/in/
+adarsh-upreti-349b23430
+
+- **Email:** 
