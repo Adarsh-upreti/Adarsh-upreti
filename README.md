@@ -33,4 +33,4 @@
 - **LinkedIn:** www.linkedin.com/in/
 adarsh-upreti-349b23430
 
-- **Email:** 
+- **Email:** 2601730205@krmu.edu.in
