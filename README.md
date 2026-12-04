@@ -19,7 +19,7 @@
 
 - **CSE103 Lab Projects**
   - Practising Git workflows, Linux commands, API interaction and documentation.
-  - GitHub: https://github.com/YOUR_USERNAME/cse103-lab-LAB3
+  - GitHub: https://github.com/Adarsh-upreti/cse103-lab-LAB3
 
 ## Currently Working On
 
